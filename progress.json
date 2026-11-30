@@ -1,5 +1,5 @@
 {
-  "day": 7,
+  "day": 8,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -7,27 +7,31 @@
     "🌐 Palantir Code Formatter Guide",
     "🌐 Maven 4 No‑Boilerplate Builds",
     "HTTP methods: GET vs POST vs PUT vs PATCH vs DELETE",
-    "🌐 Life of a Database Row"
+    "🌐 Life of a Database Row",
+    "🌐 Zero‑Boilerplate DB & UI Tests"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
     "https://www.baeldung.com/spring-ai-2-tool-calling",
     "https://www.baeldung.com/java-palantir-formatter",
     "https://foojay.io/today/no-boilerplate-maven-4-builds/",
-    "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really"
+    "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
+    "https://foojay.io/today/no-boilerplate-jee-testing/"
   ],
   "concepts": [
     "Java build version",
     "AI tool integration",
     "code formatting",
     "Maven 4 warnings",
-    "row lifecycle"
+    "row lifecycle",
+    "TestContainers testing"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
     "Intro to Tool Calling in Spring AI 2.0",
     "Guide to Palantir Code Formatter",
     "No-Boilerplate, Warning-Free and Reproducible Builds on Maven 4",
-    "The Life of a Database Row: What Really Happens Behind the Scenes"
+    "The Life of a Database Row: What Really Happens Behind the Scenes",
+    "Zero-Boilerplate Tests of Database and UI, with TestContainers, FlowLogix and Jakarta EE"
   ]
 }
