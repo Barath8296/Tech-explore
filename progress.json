@@ -1,5 +1,5 @@
 {
-  "day": 9,
+  "day": 10,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -9,7 +9,8 @@
     "HTTP methods: GET vs POST vs PUT vs PATCH vs DELETE",
     "🌐 Life of a Database Row",
     "🌐 Zero‑Boilerplate DB & UI Tests",
-    "HTTP status codes you'll see every day (200, 201, 400, 401, 403, 404, 500)"
+    "HTTP status codes you'll see every day (200, 201, 400, 401, 403, 404, 500)",
+    "🌐 Java‑only CRUD UI"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -17,7 +18,8 @@
     "https://www.baeldung.com/java-palantir-formatter",
     "https://foojay.io/today/no-boilerplate-maven-4-builds/",
     "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-    "https://foojay.io/today/no-boilerplate-jee-testing/"
+    "https://foojay.io/today/no-boilerplate-jee-testing/",
+    "https://foojay.io/today/writing-a-java-crud-screen-with-zero-frontend-code-mateu-3/"
   ],
   "concepts": [
     "Java build version",
@@ -25,7 +27,8 @@
     "code formatting",
     "Maven 4 warnings",
     "row lifecycle",
-    "TestContainers testing"
+    "TestContainers testing",
+    "zero‑frontend CRUD"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -33,6 +36,7 @@
     "Guide to Palantir Code Formatter",
     "No-Boilerplate, Warning-Free and Reproducible Builds on Maven 4",
     "The Life of a Database Row: What Really Happens Behind the Scenes",
-    "Zero-Boilerplate Tests of Database and UI, with TestContainers, FlowLogix and Jakarta EE"
+    "Zero-Boilerplate Tests of Database and UI, with TestContainers, FlowLogix and Jakarta EE",
+    "Writing a Java CRUD Screen with Zero Frontend Code: Mateu 3.0"
   ]
 }
