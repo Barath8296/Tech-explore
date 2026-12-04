@@ -1,5 +1,5 @@
 {
-  "day": 10,
+  "day": 11,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -10,7 +10,8 @@
     "🌐 Life of a Database Row",
     "🌐 Zero‑Boilerplate DB & UI Tests",
     "HTTP status codes you'll see every day (200, 201, 400, 401, 403, 404, 500)",
-    "🌐 Java‑only CRUD UI"
+    "🌐 Java‑only CRUD UI",
+    "🌐 Spring Boot 4 Built‑in HTTP Client"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -19,7 +20,8 @@
     "https://foojay.io/today/no-boilerplate-maven-4-builds/",
     "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
     "https://foojay.io/today/no-boilerplate-jee-testing/",
-    "https://foojay.io/today/writing-a-java-crud-screen-with-zero-frontend-code-mateu-3/"
+    "https://foojay.io/today/writing-a-java-crud-screen-with-zero-frontend-code-mateu-3/",
+    "https://foojay.io/today/spring-boot-4-http-interface-clients/"
   ],
   "concepts": [
     "Java build version",
@@ -28,7 +30,8 @@
     "Maven 4 warnings",
     "row lifecycle",
     "TestContainers testing",
-    "zero‑frontend CRUD"
+    "zero‑frontend CRUD",
+    "@HttpExchange clients"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -37,6 +40,7 @@
     "No-Boilerplate, Warning-Free and Reproducible Builds on Maven 4",
     "The Life of a Database Row: What Really Happens Behind the Scenes",
     "Zero-Boilerplate Tests of Database and UI, with TestContainers, FlowLogix and Jakarta EE",
-    "Writing a Java CRUD Screen with Zero Frontend Code: Mateu 3.0"
+    "Writing a Java CRUD Screen with Zero Frontend Code: Mateu 3.0",
+    "You Can Delete Feign Now: Spring Boot 4's Built-in HTTP Clients"
   ]
 }
