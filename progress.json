@@ -1,5 +1,5 @@
 {
-  "day": 11,
+  "day": 12,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -11,7 +11,8 @@
     "🌐 Zero‑Boilerplate DB & UI Tests",
     "HTTP status codes you'll see every day (200, 201, 400, 401, 403, 404, 500)",
     "🌐 Java‑only CRUD UI",
-    "🌐 Spring Boot 4 Built‑in HTTP Client"
+    "🌐 Spring Boot 4 Built‑in HTTP Client",
+    "What is a REST API, explained with a restaurant analogy"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
