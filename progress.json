@@ -1,5 +1,5 @@
 {
-  "day": 15,
+  "day": 16,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -15,7 +15,8 @@
     "What is a REST API, explained with a restaurant analogy",
     "🌐 Virtual‑Thread Friendly Data Streaming",
     "🌐 Find dead code & hidden CVEs",
-    "JSON: the language backends speak"
+    "JSON: the language backends speak",
+    "🌐 Reliable Event‑Driven Apps with Outbox"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -27,7 +28,8 @@
     "https://foojay.io/today/writing-a-java-crud-screen-with-zero-frontend-code-mateu-3/",
     "https://foojay.io/today/spring-boot-4-http-interface-clients/",
     "https://spring.io/blog/2026/12/01/stream-source-announcement",
-    "https://foojay.io/today/your-java-app-is-full-of-zombies/"
+    "https://foojay.io/today/your-java-app-is-full-of-zombies/",
+    "https://foojay.io/today/reliable-spring-boot-transactional-outbox/"
   ],
   "concepts": [
     "Java build version",
@@ -39,7 +41,8 @@
     "zero‑frontend CRUD",
     "@HttpExchange clients",
     "virtual threads streaming",
-    "dead code detection"
+    "dead code detection",
+    "transactional outbox"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -51,6 +54,7 @@
     "Writing a Java CRUD Screen with Zero Frontend Code: Mateu 3.0",
     "You Can Delete Feign Now: Spring Boot 4's Built-in HTTP Clients",
     "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
-    "Your Java App Is Full of Zombies"
+    "Your Java App Is Full of Zombies",
+    "Reliable Event-Driven Applications with Spring Boot and Namastack Outbox 2.0"
   ]
 }
