@@ -1,5 +1,5 @@
 {
-  "day": 17,
+  "day": 18,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -17,7 +17,8 @@
     "🌐 Find dead code & hidden CVEs",
     "JSON: the language backends speak",
     "🌐 Reliable Event‑Driven Apps with Outbox",
-    "🌐 Reading HikariCP Queue in a Thread Dump"
+    "🌐 Reading HikariCP Queue in a Thread Dump",
+    "Your first Spring Boot app: what @SpringBootApplication really does"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
