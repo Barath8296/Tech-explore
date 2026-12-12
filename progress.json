@@ -1,5 +1,5 @@
 {
-  "day": 18,
+  "day": 19,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -18,7 +18,8 @@
     "JSON: the language backends speak",
     "🌐 Reliable Event‑Driven Apps with Outbox",
     "🌐 Reading HikariCP Queue in a Thread Dump",
-    "Your first Spring Boot app: what @SpringBootApplication really does"
+    "Your first Spring Boot app: what @SpringBootApplication really does",
+    "🌐 Quarkus 4.0 Release Highlights"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -32,7 +33,8 @@
     "https://spring.io/blog/2026/12/01/stream-source-announcement",
     "https://foojay.io/today/your-java-app-is-full-of-zombies/",
     "https://foojay.io/today/reliable-spring-boot-transactional-outbox/",
-    "https://foojay.io/today/spring-boot-slow-but-not-down-reading-hikaricp-in-a-thread-dump/"
+    "https://foojay.io/today/spring-boot-slow-but-not-down-reading-hikaricp-in-a-thread-dump/",
+    "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java"
   ],
   "concepts": [
     "Java build version",
@@ -46,7 +48,8 @@
     "virtual threads streaming",
     "dead code detection",
     "transactional outbox",
-    "HikariCP diagnostics"
+    "HikariCP diagnostics",
+    "modern Java framework"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -60,6 +63,7 @@
     "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
     "Your Java App Is Full of Zombies",
     "Reliable Event-Driven Applications with Spring Boot and Namastack Outbox 2.0",
-    "Spring Boot slow but not down: reading HikariCP in a thread dump"
+    "Spring Boot slow but not down: reading HikariCP in a thread dump",
+    "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More"
   ]
 }
