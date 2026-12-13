@@ -1,5 +1,5 @@
 {
-  "day": 19,
+  "day": 20,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -19,7 +19,8 @@
     "🌐 Reliable Event‑Driven Apps with Outbox",
     "🌐 Reading HikariCP Queue in a Thread Dump",
     "Your first Spring Boot app: what @SpringBootApplication really does",
-    "🌐 Quarkus 4.0 Release Highlights"
+    "🌐 Quarkus 4.0 Release Highlights",
+    "🌐 $1‑Month Java Backend Hosting"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -34,7 +35,8 @@
     "https://foojay.io/today/your-java-app-is-full-of-zombies/",
     "https://foojay.io/today/reliable-spring-boot-transactional-outbox/",
     "https://foojay.io/today/spring-boot-slow-but-not-down-reading-hikaricp-in-a-thread-dump/",
-    "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java"
+    "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
+    "https://foojay.io/today/server-for-1-dollar-per-month/"
   ],
   "concepts": [
     "Java build version",
@@ -49,7 +51,8 @@
     "dead code detection",
     "transactional outbox",
     "HikariCP diagnostics",
-    "modern Java framework"
+    "modern Java framework",
+    "cheap cloud server"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -64,6 +67,7 @@
     "Your Java App Is Full of Zombies",
     "Reliable Event-Driven Applications with Spring Boot and Namastack Outbox 2.0",
     "Spring Boot slow but not down: reading HikariCP in a thread dump",
-    "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More"
+    "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+    "Server for $1 Per Month"
   ]
 }
