@@ -1,5 +1,5 @@
 {
-  "day": 20,
+  "day": 21,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -20,7 +20,8 @@
     "🌐 Reading HikariCP Queue in a Thread Dump",
     "Your first Spring Boot app: what @SpringBootApplication really does",
     "🌐 Quarkus 4.0 Release Highlights",
-    "🌐 $1‑Month Java Backend Hosting"
+    "🌐 $1‑Month Java Backend Hosting",
+    "@RestController and @GetMapping: writing your first endpoint"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
