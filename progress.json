@@ -1,5 +1,5 @@
 {
-  "day": 21,
+  "day": 22,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -21,7 +21,8 @@
     "Your first Spring Boot app: what @SpringBootApplication really does",
     "🌐 Quarkus 4.0 Release Highlights",
     "🌐 $1‑Month Java Backend Hosting",
-    "@RestController and @GetMapping: writing your first endpoint"
+    "@RestController and @GetMapping: writing your first endpoint",
+    "🌐 Bound API response size with HttpClient"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -37,7 +38,8 @@
     "https://foojay.io/today/reliable-spring-boot-transactional-outbox/",
     "https://foojay.io/today/spring-boot-slow-but-not-down-reading-hikaricp-in-a-thread-dump/",
     "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
-    "https://foojay.io/today/server-for-1-dollar-per-month/"
+    "https://foojay.io/today/server-for-1-dollar-per-month/",
+    "https://foojay.io/today/bound-an-api-response-body-with-java-httpclient/"
   ],
   "concepts": [
     "Java build version",
@@ -53,7 +55,8 @@
     "transactional outbox",
     "HikariCP diagnostics",
     "modern Java framework",
-    "cheap cloud server"
+    "cheap cloud server",
+    "response limiting"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -69,6 +72,7 @@
     "Reliable Event-Driven Applications with Spring Boot and Namastack Outbox 2.0",
     "Spring Boot slow but not down: reading HikariCP in a thread dump",
     "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
-    "Server for $1 Per Month"
+    "Server for $1 Per Month",
+    "Bound an API response body with Java HttpClient"
   ]
 }
