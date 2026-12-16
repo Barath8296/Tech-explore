@@ -1,5 +1,5 @@
 {
-  "day": 22,
+  "day": 23,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -22,7 +22,8 @@
     "🌐 Quarkus 4.0 Release Highlights",
     "🌐 $1‑Month Java Backend Hosting",
     "@RestController and @GetMapping: writing your first endpoint",
-    "🌐 Bound API response size with HttpClient"
+    "🌐 Bound API response size with HttpClient",
+    "🌐 Spring Boot starter for Apache NiFi"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -39,7 +40,8 @@
     "https://foojay.io/today/spring-boot-slow-but-not-down-reading-hikaricp-in-a-thread-dump/",
     "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
     "https://foojay.io/today/server-for-1-dollar-per-month/",
-    "https://foojay.io/today/bound-an-api-response-body-with-java-httpclient/"
+    "https://foojay.io/today/bound-an-api-response-body-with-java-httpclient/",
+    "https://foojay.io/today/engaidro-spring-boot-starter-for-apache-nifi/"
   ],
   "concepts": [
     "Java build version",
@@ -56,7 +58,8 @@
     "HikariCP diagnostics",
     "modern Java framework",
     "cheap cloud server",
-    "response limiting"
+    "response limiting",
+    "NiFi client integration"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -73,6 +76,7 @@
     "Spring Boot slow but not down: reading HikariCP in a thread dump",
     "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
     "Server for $1 Per Month",
-    "Bound an API response body with Java HttpClient"
+    "Bound an API response body with Java HttpClient",
+    "EngAidro: Controlling Apache NiFi from Spring Boot Without Writing a REST Client"
   ]
 }
