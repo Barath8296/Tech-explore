@@ -1,5 +1,5 @@
 {
-  "day": 23,
+  "day": 24,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -23,7 +23,8 @@
     "🌐 $1‑Month Java Backend Hosting",
     "@RestController and @GetMapping: writing your first endpoint",
     "🌐 Bound API response size with HttpClient",
-    "🌐 Spring Boot starter for Apache NiFi"
+    "🌐 Spring Boot starter for Apache NiFi",
+    "@PathVariable vs @RequestParam"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
