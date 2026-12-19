@@ -1,5 +1,5 @@
 {
-  "day": 25,
+  "day": 26,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -25,7 +25,8 @@
     "🌐 Bound API response size with HttpClient",
     "🌐 Spring Boot starter for Apache NiFi",
     "@PathVariable vs @RequestParam",
-    "🌐 Spring Data JPA → MongoDB migration"
+    "🌐 Spring Data JPA → MongoDB migration",
+    "🌐 GC spikes from async fan‑out"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -44,7 +45,8 @@
     "https://foojay.io/today/server-for-1-dollar-per-month/",
     "https://foojay.io/today/bound-an-api-response-body-with-java-httpclient/",
     "https://foojay.io/today/engaidro-spring-boot-starter-for-apache-nifi/",
-    "https://foojay.io/today/from-spring-data-jpa-to-mongodb/"
+    "https://foojay.io/today/from-spring-data-jpa-to-mongodb/",
+    "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java"
   ],
   "concepts": [
     "Java build version",
@@ -63,7 +65,8 @@
     "cheap cloud server",
     "response limiting",
     "NiFi client integration",
-    "Hibernate MongoDB extension"
+    "Hibernate MongoDB extension",
+    "CompletableFuture executor"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -82,6 +85,7 @@
     "Server for $1 Per Month",
     "Bound an API response body with Java HttpClient",
     "EngAidro: Controlling Apache NiFi from Spring Boot Without Writing a REST Client",
-    "From Spring Data JPA to MongoDB"
+    "From Spring Data JPA to MongoDB",
+    "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing"
   ]
 }
