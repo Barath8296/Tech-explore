@@ -1,5 +1,5 @@
 {
-  "day": 26,
+  "day": 27,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -26,7 +26,8 @@
     "🌐 Spring Boot starter for Apache NiFi",
     "@PathVariable vs @RequestParam",
     "🌐 Spring Data JPA → MongoDB migration",
-    "🌐 GC spikes from async fan‑out"
+    "🌐 GC spikes from async fan‑out",
+    "Dependency Injection: why Spring creates objects for you"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
