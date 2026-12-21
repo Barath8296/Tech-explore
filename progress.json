@@ -1,5 +1,5 @@
 {
-  "day": 27,
+  "day": 28,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -27,7 +27,8 @@
     "@PathVariable vs @RequestParam",
     "🌐 Spring Data JPA → MongoDB migration",
     "🌐 GC spikes from async fan‑out",
-    "Dependency Injection: why Spring creates objects for you"
+    "Dependency Injection: why Spring creates objects for you",
+    "🌐 Zero‑Config GraalVM Metadata & JPQL Linting"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -47,7 +48,8 @@
     "https://foojay.io/today/bound-an-api-response-body-with-java-httpclient/",
     "https://foojay.io/today/engaidro-spring-boot-starter-for-apache-nifi/",
     "https://foojay.io/today/from-spring-data-jpa-to-mongodb/",
-    "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java"
+    "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
+    "https://foojay.io/today/graalvm-metadata-jpql-linting-jpa-gradle/"
   ],
   "concepts": [
     "Java build version",
@@ -67,7 +69,8 @@
     "response limiting",
     "NiFi client integration",
     "Hibernate MongoDB extension",
-    "CompletableFuture executor"
+    "CompletableFuture executor",
+    "GraalVM reflection, JPQL linting"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -87,6 +90,7 @@
     "Bound an API response body with Java HttpClient",
     "EngAidro: Controlling Apache NiFi from Spring Boot Without Writing a REST Client",
     "From Spring Data JPA to MongoDB",
-    "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing"
+    "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+    "Zero-Config GraalVM Reflection Metadata and Compile-Time JPQL Linting for JPA in Gradle"
   ]
 }
