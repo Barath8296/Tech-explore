@@ -1,5 +1,5 @@
 {
-  "day": 28,
+  "day": 29,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -28,7 +28,8 @@
     "🌐 Spring Data JPA → MongoDB migration",
     "🌐 GC spikes from async fan‑out",
     "Dependency Injection: why Spring creates objects for you",
-    "🌐 Zero‑Config GraalVM Metadata & JPQL Linting"
+    "🌐 Zero‑Config GraalVM Metadata & JPQL Linting",
+    "🌐 Garbage costs when you create it"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -49,7 +50,8 @@
     "https://foojay.io/today/engaidro-spring-boot-starter-for-apache-nifi/",
     "https://foojay.io/today/from-spring-data-jpa-to-mongodb/",
     "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
-    "https://foojay.io/today/graalvm-metadata-jpql-linting-jpa-gradle/"
+    "https://foojay.io/today/graalvm-metadata-jpql-linting-jpa-gradle/",
+    "https://foojay.io/today/garbage-costs-when-you-create-it/"
   ],
   "concepts": [
     "Java build version",
@@ -70,7 +72,8 @@
     "NiFi client integration",
     "Hibernate MongoDB extension",
     "CompletableFuture executor",
-    "GraalVM reflection, JPQL linting"
+    "GraalVM reflection, JPQL linting",
+    "object allocation"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -91,6 +94,7 @@
     "EngAidro: Controlling Apache NiFi from Spring Boot Without Writing a REST Client",
     "From Spring Data JPA to MongoDB",
     "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
-    "Zero-Config GraalVM Reflection Metadata and Compile-Time JPQL Linting for JPA in Gradle"
+    "Zero-Config GraalVM Reflection Metadata and Compile-Time JPQL Linting for JPA in Gradle",
+    "Garbage costs when you create it"
   ]
 }
