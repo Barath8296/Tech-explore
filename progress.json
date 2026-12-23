@@ -1,5 +1,5 @@
 {
-  "day": 29,
+  "day": 30,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -29,7 +29,8 @@
     "🌐 GC spikes from async fan‑out",
     "Dependency Injection: why Spring creates objects for you",
     "🌐 Zero‑Config GraalVM Metadata & JPQL Linting",
-    "🌐 Garbage costs when you create it"
+    "🌐 Garbage costs when you create it",
+    "@Component, @Service, @Repository: same thing, different labels?"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
