@@ -1,5 +1,5 @@
 {
-  "day": 30,
+  "day": 31,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -30,7 +30,8 @@
     "Dependency Injection: why Spring creates objects for you",
     "🌐 Zero‑Config GraalVM Metadata & JPQL Linting",
     "🌐 Garbage costs when you create it",
-    "@Component, @Service, @Repository: same thing, different labels?"
+    "@Component, @Service, @Repository: same thing, different labels?",
+    "🌐 Java on Kubernetes – Memory & CPU Limits"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
@@ -52,7 +53,8 @@
     "https://foojay.io/today/from-spring-data-jpa-to-mongodb/",
     "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java",
     "https://foojay.io/today/graalvm-metadata-jpql-linting-jpa-gradle/",
-    "https://foojay.io/today/garbage-costs-when-you-create-it/"
+    "https://foojay.io/today/garbage-costs-when-you-create-it/",
+    "https://foojay.io/today/java-kubernetes-jvm-memory-cpu-containers/"
   ],
   "concepts": [
     "Java build version",
@@ -74,7 +76,8 @@
     "Hibernate MongoDB extension",
     "CompletableFuture executor",
     "GraalVM reflection, JPQL linting",
-    "object allocation"
+    "object allocation",
+    "container resource limits"
   ],
   "article_titles": [
     "Do You Know Which Java Build You Are Running?",
@@ -96,6 +99,7 @@
     "From Spring Data JPA to MongoDB",
     "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
     "Zero-Config GraalVM Reflection Metadata and Compile-Time JPQL Linting for JPA in Gradle",
-    "Garbage costs when you create it"
+    "Garbage costs when you create it",
+    "Java on Kubernetes: JVM Memory and CPU in Containers, Tested on JDK 17, 21 and 25"
   ]
 }
