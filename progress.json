@@ -1,5 +1,5 @@
 {
-  "day": 32,
+  "day": 33,
   "covered": [
     "🌐 Know Your Java Build",
     "🌐 Tool Calling in Spring AI 2.0",
@@ -32,7 +32,8 @@
     "🌐 Garbage costs when you create it",
     "@Component, @Service, @Repository: same thing, different labels?",
     "🌐 Java on Kubernetes – Memory & CPU Limits",
-    "🌐 High‑Frequency Trading Lessons for Java Latency"
+    "🌐 High‑Frequency Trading Lessons for Java Latency",
+    "application.properties vs application.yml"
   ],
   "sources": [
     "https://foojay.io/today/which-java-build-are-you-running/",
